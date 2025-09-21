@@ -1,0 +1,36 @@
+{
+  "episodes": [
+    {
+      "title": "A Capacidade Criativa Humana e a Inteligência Positiva",
+      "description": "Episódio gerado automaticamente a partir de artigo.",
+      "date": "2025-09-19",
+      "audio": "/podcasts/A_Capacidade_Criativa_Humana_e_a_Inteligncia_Positiva.mp3",
+      "duration": 0,
+      "text": "/textos/A_Capacidade_Criativa_Humana_e_a_Inteligncia_Positiva.html"
+    },
+    {
+      "title": "A Criatividade como Ciência - O Contraponto à Tomada de Decisão Eficiente",
+      "description": "Episódio gerado automaticamente a partir de artigo.",
+      "date": "2025-09-19",
+      "audio": "/podcasts/A_Criatividade_como_Cincia_O_Contraponto_Tomada_de_Deciso_Eficiente.mp3",
+      "duration": 0,
+      "text": "/textos/A_Criatividade_como_Cincia_O_Contraponto_Tomada_de_Deciso_Eficiente.html"
+    },
+    {
+      "title": "A Criatividade Humana - princípios da Inteligência Artificial aliados à Inteligência Natural para apoiar Negócios",
+      "description": "Episódio gerado automaticamente a partir de artigo.",
+      "date": "2025-09-19",
+      "audio": "/podcasts/A_Criatividade_Humana_princpios_da_Inteligncia_Artificial_aliados_Inteligncia_Natural_para_apoiar_Negcios.mp3",
+      "duration": 0,
+      "text": "/textos/A_Criatividade_Humana_princpios_da_Inteligncia_Artificial_aliados_Inteligncia_Natural_para_apoiar_Negcios.html"
+    },
+    {
+      "title": "Criatividade e as estruturas de redes corporativas",
+      "description": "Episódio gerado automaticamente a partir de artigo.",
+      "date": "2025-09-19",
+      "audio": "/podcasts/Criatividade_e_as_estruturas_de_redes_corporativas.mp3",
+      "duration": 0,
+      "text": "/textos/Criatividade_e_as_estruturas_de_redes_corporativas.html"
+    }
+  ]
+}
